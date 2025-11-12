@@ -119,7 +119,7 @@ echo
 echo Build completed
 echo
 /bin/echo -n "Performing smoke test to assert that built binary is working and dynamic libraries can be resolved.. "
-if test "x$(/Users/bjornl/Bjorn/scripts/tmux/bin/tmux -V)" = "xtmux ${tmux_release}"; then echo pass; else echo fail; fi
+if test "x$(${target_dir}/bin/tmux -V)" = "xtmux ${tmux_release}"; then echo pass; else echo fail; fi
 
 echo
 echo =================================================================================================
